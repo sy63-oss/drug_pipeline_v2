@@ -1,0 +1,22 @@
+[project]
+name = "drug-pipeline"
+version = "0.1.0"
+description = "build a drug pipeline"
+readme = "README.md"
+authors = [
+    { name = "sy63-oss", email = "56993785+sy63-oss@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=3.1.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]                 #permet à tests/ de faire from pipeline import ...
+testpaths = ["tests"]
